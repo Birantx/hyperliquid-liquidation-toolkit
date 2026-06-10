@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hyperliquid-liquidation-toolkit"
+version = "0.1.0"
+description = "Liquidation-price and liquidation-cluster (V-Risk) math for Hyperliquid perpetuals. A market-structure toolkit, not a trading system."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Birant Egin", email = "birantegin2@gmail.com" }]
+keywords = ["hyperliquid", "perpetuals", "liquidation", "trading", "market-structure", "quant"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/birantegin/hyperliquid-liquidation-toolkit"
+Repository = "https://github.com/birantegin/hyperliquid-liquidation-toolkit"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hyperliquid_liquidation_toolkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
